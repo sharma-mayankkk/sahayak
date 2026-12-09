@@ -7,7 +7,6 @@ import {
   HeartPulse,
   Users,
   MapPin,
-  ArrowUpRight,
   ChevronLeft,
   ChevronRight,
   X,
@@ -100,16 +99,6 @@ function Schemes() {
     return () => clearTimeout(timer);
   }, [searchInput]);
 
-  // Sync category with URL
-  useEffect(() => {
-    const urlCategory = searchParams.get("category") || "All";
-
-    if (urlCategory !== category) {
-      setCategory(urlCategory);
-      setCurrentPage(1);
-    }
-  }, [searchParams]);
-
   const handleCategoryChange = (selectedCategory) => {
     setCategory(selectedCategory);
     setCurrentPage(1);
@@ -190,30 +179,27 @@ function Schemes() {
     searchInput.trim() !== "";
 
   return (
-    <div className="min-h-screen bg-background">
-
-      {/* MAIN CONTENT */}
+    <div className="page-shell min-h-screen">
       <section className="mx-auto max-w-7xl px-6 py-10 md:px-10 md:py-14">
 
         {/* PAGE TITLE + SEARCH */}
         <div className="flex flex-col justify-between gap-6 border-b border-border pb-8 md:flex-row md:items-end">
-
           <div>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-terracotta">
+            <p className="editorial-kicker">
               Discover government support
             </p>
 
-            <h1 className="font-heading text-3xl tracking-tight text-primary md:text-4xl">
+            <h1 className="mt-4 text-[42px] tracking-tight md:text-[52px]">
               Explore schemes
             </h1>
 
-            <p className="mt-2 text-sm text-muted">
+            <p className="mt-3 text-sm leading-7 text-muted">
               Find benefits and opportunities that match your needs.
             </p>
           </div>
 
           {/* SEARCH */}
-          <div className="flex w-full items-center rounded-lg border border-border bg-white px-3 transition focus-within:border-primary/50 focus-within:shadow-sm md:max-w-sm">
+          <div className="flex w-full items-center rounded-[9px_12px_8px_11px] border border-border bg-white px-3 transition focus-within:border-primary/50 focus-within:shadow-sm md:max-w-sm">
             <Search size={19} className="shrink-0 text-muted" />
 
             <input
@@ -238,7 +224,6 @@ function Schemes() {
 
         {/* FILTER BAR */}
         <div className="flex flex-col justify-between gap-5 py-7 lg:flex-row lg:items-center">
-
           <div className="flex flex-wrap items-center gap-2">
             {categories.map((item) => {
               const Icon = item.icon;
@@ -248,11 +233,10 @@ function Schemes() {
                 <button
                   key={item.name}
                   onClick={() => handleCategoryChange(item.name)}
-                  className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-all duration-200 ${
-                    active
+                  className={`flex items-center gap-2 rounded-[8px_11px_7px_10px] border px-4 py-2 text-sm font-medium transition-all duration-200 ${active
                       ? "border-primary bg-primary text-white"
                       : "border-border bg-white text-charcoal hover:border-primary/40 hover:bg-sage/50"
-                  }`}
+                    }`}
                 >
                   {Icon && <Icon size={15} />}
                   {item.name}
@@ -292,13 +276,13 @@ function Schemes() {
         </div>
 
         {/* RESULTS HEADING */}
-        <div className="mb-6 flex items-center justify-between border-b border-border pb-4">
+        <div className="mb-7 flex items-center justify-between border-b border-border pb-4">
           <div>
             <h2 className="text-base font-semibold text-charcoal">
               {category === "All" ? "All schemes" : category}
             </h2>
 
-            <p className="mt-1 text-xs text-muted">
+            <p className="mt-2 text-xs text-muted">
               Browse available government schemes and their benefits.
             </p>
           </div>
@@ -306,17 +290,18 @@ function Schemes() {
 
         {/* LOADING */}
         {loading && (
-          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {Array.from({ length: 6 }).map((_, index) => (
               <div
                 key={index}
-                className="animate-pulse rounded-xl border border-border bg-white p-6"
+                className="animate-pulse rounded-xl border border-border bg-white p-7"
               >
-                <div className="mb-5 h-5 w-24 rounded bg-sage" />
-                <div className="mb-3 h-6 w-3/4 rounded bg-sage" />
-                <div className="mb-2 h-3 w-full rounded bg-sage" />
-                <div className="h-3 w-5/6 rounded bg-sage" />
-                <div className="mt-8 h-8 w-28 rounded bg-sage" />
+                <div className="mb-6 h-6 w-24 rounded-full bg-sage/40" />
+                <div className="mb-4 h-7 w-3/4 rounded bg-sage/40" />
+                <div className="mb-3 h-3 w-full rounded bg-sage/30" />
+                <div className="h-3 w-5/6 rounded bg-sage/30" />
+                <div className="mt-8 h-16 rounded bg-sage/30" />
+                <div className="mt-8 h-10 w-32 rounded bg-sage/30" />
               </div>
             ))}
           </div>
@@ -325,7 +310,9 @@ function Schemes() {
         {/* ERROR */}
         {!loading && error && (
           <div className="rounded-xl border border-red-200 bg-red-50 px-6 py-12 text-center">
-            <p className="text-sm font-medium text-red-800">{error}</p>
+            <p className="text-sm font-medium text-red-800">
+              {error}
+            </p>
 
             <button
               onClick={() => setRetryCount((count) => count + 1)}
@@ -363,8 +350,7 @@ function Schemes() {
         {/* SCHEME CARDS */}
         {!loading && !error && schemes.length > 0 && (
           <>
-            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-
+            <div className="grid items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3">
               {schemes.map((scheme) => {
                 const schemeId =
                   scheme._id || scheme.id || scheme.slug;
@@ -374,58 +360,59 @@ function Schemes() {
                 return (
                   <article
                     key={schemeId}
-                    className="group flex flex-col rounded-xl border border-border bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/25 hover:shadow-[0_12px_35px_rgba(24,61,53,0.07)]"
+                    className="card card-interactive flex h-full flex-col p-7 sm:p-8"
                   >
-                    <div className="mb-5 flex items-center justify-between">
-                      <span className="rounded-full bg-sage px-3 py-1.5 text-xs font-semibold text-primary">
+                    {/* CATEGORY */}
+                    <div className="mb-5">
+                      <span className="badge">
                         {scheme.category || "Government Scheme"}
                       </span>
-
-                      <ArrowUpRight
-                        size={18}
-                        className="text-muted transition duration-200 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-terracotta"
-                      />
                     </div>
 
-                    <h3 className="font-heading text-xl leading-snug text-primary">
+                    {/* TITLE */}
+                    <h3 className="min-h-[60px] font-heading text-[23px] leading-[1.3] text-primary">
                       {scheme.name}
                     </h3>
 
-                    <p className="mt-3 line-clamp-3 text-sm leading-6 text-muted">
+                    {/* DESCRIPTION */}
+                    <p className="mt-4 min-h-[78px] line-clamp-3 text-sm leading-7 text-muted">
                       {scheme.description ||
                         "Explore this scheme to understand its benefits and eligibility criteria."}
                     </p>
 
+                    {/* BENEFITS */}
                     {benefit && (
-                      <div className="mt-5 border-l-2 border-terracotta pl-3">
-                        <p className="text-[11px] font-semibold uppercase tracking-wider text-muted">
+                      <div className="mt-6 rounded-lg border-l-[3px] border-terracotta bg-[#FAF8F3] px-4 py-4">
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-muted">
                           Key benefit
                         </p>
 
-                        <p className="mt-1 text-sm font-medium leading-5 text-charcoal">
+                        <p className="mt-2 text-sm leading-6 text-charcoal">
                           {benefit.description}
                         </p>
 
                         {benefit.amount && (
-                          <p className="mt-1 text-sm font-semibold text-primary">
+                          <p className="mt-2 text-sm font-semibold text-primary">
                             {benefit.amount}
                           </p>
                         )}
                       </div>
                     )}
 
-                    <div className="mt-auto border-t border-border pt-5">
-                      <div className="mb-4 flex items-center gap-2 text-xs text-muted">
-                        <MapPin size={14} />
-                        {scheme.state || "Location not specified"}
+                    {/* FOOTER */}
+                    <div className="mt-auto border-t border-border pt-6">
+                      <div className="mb-5 flex items-center gap-2 text-sm text-muted">
+                        <MapPin size={15} className="shrink-0" />
+                        <span>
+                          {scheme.state || "Location not specified"}
+                        </span>
                       </div>
 
                       <Link
                         to={`/schemes/${schemeId}`}
-                        className="flex items-center justify-between text-sm font-semibold text-primary transition hover:text-terracotta"
+                        className="btn-secondary inline-flex w-full justify-center sm:w-auto"
                       >
                         View scheme details
-                        <ArrowUpRight size={17} />
                       </Link>
                     </div>
                   </article>
@@ -435,7 +422,7 @@ function Schemes() {
 
             {/* PAGINATION */}
             {totalPages > 1 && (
-              <div className="mt-12 flex items-center justify-center gap-5">
+              <div className="mt-14 flex items-center justify-center gap-5">
                 <button
                   disabled={currentPage <= 1}
                   onClick={() => {
@@ -449,7 +436,9 @@ function Schemes() {
                 </button>
 
                 <span className="text-sm text-muted">
-                  Page <strong className="text-primary">{currentPage}</strong> of {totalPages}
+                  Page{" "}
+                  <strong className="text-primary">{currentPage}</strong>{" "}
+                  of {totalPages}
                 </span>
 
                 <button

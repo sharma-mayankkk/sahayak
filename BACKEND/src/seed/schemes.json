@@ -1,0 +1,500 @@
+[
+  {
+    "name": "National Means-cum-Merit Scholarship Scheme",
+    "slug": "national-means-cum-merit-scholarship-scheme",
+    "description": "A central sector scholarship scheme by the Department of School Education and Literacy to award scholarships to meritorious students of economically weaker sections to arrest their drop out at class VIII and encourage them to continue their education at the secondary stage.",
+    "category": "Education",
+    "state": "All India",
+    "benefits": {
+      "description": "Direct Benefit Transfer scholarship awarded to selected students studying in classes IX to XII in government, government-aided, and local body schools.",
+      "amount": "Rs. 12,000 per annum"
+    },
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Student"
+      ],
+      "incomeLimit": 350000,
+      "additionalCriteria": [
+        "Parental income from all sources must not exceed Rs. 3,50,000 per annum.",
+        "Minimum 55% marks or equivalent grade in Class VII and Class VIII examinations (5% relaxation for SC/ST students).",
+        "Must study as a regular student in a Government, Government-aided, or local body school."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Educational Certificates and Marksheets",
+      "Caste Certificate",
+      "Income Certificate of Parents",
+      "Domicile Certificate",
+      "Bank Account Details"
+    ],
+    "application": {
+      "mode": "Online",
+      "url": "https://scholarships.gov.in/",
+      "instructions": [
+        "Register on the National Scholarship Portal (NSP) under the Applicant Corner.",
+        "Log in using the generated Application ID and password.",
+        "Fill out the application form, upload supporting documents, and submit online."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/nmmss",
+    "isActive": true
+  },
+  {
+    "name": "PM-YASASVI Post-Matric Scholarship for OBC, EBC and DNT Students",
+    "slug": "pm-yasasvi-post-matric-scholarship-obc-ebc-dnt",
+    "description": "A centrally sponsored scholarship scheme providing financial assistance to OBC, Economically Backward Class (EBC), and Denotified, Nomadic and Semi-Nomadic Tribe (DNT) students studying at post-matriculation or post-secondary stages.",
+    "category": "Education",
+    "state": "All India",
+    "benefits": {
+      "description": "Academic allowance and reimbursement of non-refundable tuition fees for recognized post-matriculation courses.",
+      "amount": "As per scheme guidelines"
+    },
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "OBC",
+        "EBC",
+        "DNT"
+      ],
+      "occupations": [
+        "Student"
+      ],
+      "incomeLimit": 250000,
+      "additionalCriteria": [
+        "Annual income of parents or guardians from all sources must not exceed Rs. 2,50,000.",
+        "Must be enrolled in a recognized post-matriculation or post-secondary course in India."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Passport-size Photograph",
+      "Educational Qualification Marksheets",
+      "Valid Income Certificate",
+      "Domicile Certificate",
+      "Caste or Community Certificate",
+      "Bank Account Details"
+    ],
+    "application": {
+      "mode": "Online",
+      "url": "https://scholarships.gov.in/",
+      "instructions": [
+        "Visit the National Scholarship Portal and select New Registration.",
+        "Complete registration and log in to select the PM-YASASVI Post-Matric Scholarship scheme.",
+        "Upload required certificates and submit the application before the state deadline."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/pm-yasasvipmsobcebcdnts",
+    "isActive": true
+  },
+  {
+    "name": "Mukhyamantri Medhavi Vidyarthi Yojana",
+    "slug": "mukhyamantri-medhavi-vidyarthi-yojana",
+    "description": "A Madhya Pradesh state scholarship scheme launched by the Department of Technical Education and Skill Development to pay higher education tuition fees for meritorious students from economically weaker and middle-income families.",
+    "category": "Education",
+    "state": "Madhya Pradesh",
+    "benefits": {
+      "description": "Covers full tuition fees for medical, law, and general undergraduate degrees, and up to Rs. 1,50,000 or actual tuition fees (whichever is lower) for engineering courses.",
+      "amount": "Up to Rs. 1,50,000 or full tuition fees as per course guidelines"
+    },
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Student"
+      ],
+      "incomeLimit": 600000,
+      "additionalCriteria": [
+        "Applicant must be a permanent resident of Madhya Pradesh.",
+        "Must have scored at least 70% in Class 12 from MP Board (MPBSE) or at least 85% from CBSE/ICSE.",
+        "Annual family income from all sources must be less than Rs. 6,00,000."
+      ]
+    },
+    "requiredDocuments": [
+      "Domicile Certificate of Madhya Pradesh",
+      "Samagra ID",
+      "Class 10 and Class 12 Marksheets",
+      "Income Certificate",
+      "Aadhaar Card",
+      "Bank Passbook",
+      "College Admission and Fee Receipt"
+    ],
+    "application": {
+      "mode": "Online",
+      "url": "http://scholarshipportal.mp.nic.in/MedhaviChhatra/",
+      "instructions": [
+        "Visit the Madhya Pradesh Medhavi Chhatra Portal and register as a new applicant.",
+        "Verify Samagra ID and Aadhaar details and complete the course and institution form.",
+        "Submit the online application and provide a hard copy with documents to the respective institute for verification."
+      ]
+    },
+    "officialSource": "http://scholarshipportal.mp.nic.in/MedhaviChhatra/Public/CoursesAndInstitutes.aspx",
+    "isActive": true
+  },
+  {
+    "name": "Pradhan Mantri Kisan Samman Nidhi",
+    "slug": "pradhan-mantri-kisan-samman-nidhi",
+    "description": "A central sector income support scheme by the Ministry of Agriculture and Farmers Welfare providing direct financial assistance to landholding farmer families across India to meet agricultural and domestic needs.",
+    "category": "Agriculture",
+    "state": "All India",
+    "benefits": {
+      "description": "Direct income support transferred in three equal four-monthly installments of Rs. 2,000 each into Aadhaar-seeded bank accounts.",
+      "amount": "Rs. 6,000 per annum"
+    },
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Farmer"
+      ],
+      "incomeLimit": null,
+      "additionalCriteria": [
+        "Applicant must belong to a landholding farmer family with cultivable land recorded in state land records.",
+        "Mandatory e-KYC completion is required to receive installments.",
+        "Institutional landholders and higher-income taxpayer categories are excluded as per scheme guidelines."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Landholding Ownership Records (Khatauni/Khasra)",
+      "Aadhaar-linked Bank Account Details"
+    ],
+    "application": {
+      "mode": "Both",
+      "url": "https://pmkisan.gov.in/",
+      "instructions": [
+        "Visit the PM-KISAN portal and select New Farmer Registration under Farmers Corner, or visit a Common Service Centre (CSC).",
+        "Enter Aadhaar number, state, and land record details.",
+        "Complete mandatory e-KYC via OTP or biometric authentication."
+      ]
+    },
+    "officialSource": "https://pmkisan.gov.in/",
+    "isActive": true
+  },
+  {
+    "name": "Pradhan Mantri Krishi Sinchayee Yojana - Per Drop More Crop",
+    "slug": "pradhan-mantri-krishi-sinchayee-yojana-per-drop-more-crop",
+    "description": "A centrally sponsored scheme by the Department of Agriculture and Farmers Welfare promoting water-use efficiency at the farm level through micro-irrigation technologies such as drip and sprinkler irrigation systems.",
+    "category": "Agriculture",
+    "state": "All India",
+    "benefits": {
+      "description": "Financial subsidy transferred via Direct Benefit Transfer (DBT) for installing BIS-marked drip and sprinkler irrigation systems up to a ceiling of 5 hectares per beneficiary.",
+      "amount": "As per scheme guidelines"
+    },
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Farmer"
+      ],
+      "incomeLimit": null,
+      "additionalCriteria": [
+        "All farmers across Indian States and Union Territories are eligible.",
+        "Subsidy is capped at an overall ceiling of 5 hectares per beneficiary.",
+        "Beneficiaries must purchase only BIS-marked micro-irrigation systems."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Proof of Agricultural Land Documents",
+      "Bank Account Details",
+      "Domicile Certificate",
+      "Caste Certificate (if applicable)",
+      "Passport-size Photograph"
+    ],
+    "application": {
+      "mode": "Both",
+      "url": "https://www.pmksy.gov.in/",
+      "instructions": [
+        "Contact the Block or District Agriculture Office through the local Gram Panchayat or register on the state micro-irrigation portal.",
+        "Submit the filled application form along with land ownership and Aadhaar documents.",
+        "Install approved BIS-marked equipment after administrative sanction for DBT subsidy release."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/pmksypdmc",
+    "isActive": true
+  },
+  {
+    "name": "Pradhan Mantri Kisan Maandhan Yojana",
+    "slug": "pradhan-mantri-kisan-maandhan-yojana",
+    "description": "A voluntary and contributory central pension scheme by the Department of Agriculture and Farmers Welfare providing old-age social security to small and marginal farmers.",
+    "category": "Agriculture",
+    "state": "All India",
+    "benefits": {
+      "description": "Guaranteed monthly pension after attaining the age of 60 years, with a 50% family pension to the spouse in case of the subscriber's death.",
+      "amount": "Rs. 3,000 per month"
+    },
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 40,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Farmer"
+      ],
+      "incomeLimit": null,
+      "additionalCriteria": [
+        "Applicant must be a Small or Marginal Farmer with cultivable landholding up to 2 hectares as per state land records.",
+        "Entry age must be between 18 and 40 years.",
+        "Monthly subscriber contribution ranges from Rs. 55 to Rs. 200 depending on entry age, matched equally by the Government of India."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Savings Bank Account Passbook or Statement with IFSC Code",
+      "Land Ownership Records"
+    ],
+    "application": {
+      "mode": "Both",
+      "url": "https://maandhan.in/",
+      "instructions": [
+        "Visit the nearest Common Service Centre (CSC) or self-enroll online at maandhan.in.",
+        "Provide Aadhaar number and savings bank account details for auto-debit mandate.",
+        "Complete biometric or OTP authentication to generate the Kisan Pension Account Number."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/pmkmdy",
+    "isActive": true
+  },
+  {
+    "name": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana",
+    "slug": "ayushman-bharat-pradhan-mantri-jan-arogya-yojana",
+    "description": "A flagship central health assurance scheme by the Ministry of Health and Family Welfare providing cashless secondary and tertiary hospitalization care to vulnerable families across empanelled public and private hospitals.",
+    "category": "Healthcare",
+    "state": "All India",
+    "benefits": {
+      "description": "Cashless health coverage per family per year for hospitalization, surgeries, diagnostics, pre-hospitalization (up to 3 days), and post-hospitalization (up to 15 days), covering pre-existing diseases from day one.",
+      "amount": "Rs. 5,00,000 per family per year"
+    },
+    "eligibility": {
+      "minAge": 0,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [],
+      "incomeLimit": null,
+      "additionalCriteria": [
+        "Families identified under Socio-Economic Caste Census (SECC) deprivation criteria, NFSA ration card holders, or eligible state-extended beneficiary categories.",
+        "No restriction on family size or age."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Ration Card or PM-JAY Family Identification Letter",
+      "Mobile Number"
+    ],
+    "application": {
+      "mode": "Both",
+      "url": "https://dashboard.nha.gov.in/",
+      "instructions": [
+        "Verify family eligibility online via the National Health Authority beneficiary portal or at an empanelled hospital desk / Common Service Centre.",
+        "Complete Aadhaar e-KYC verification.",
+        "Download the Ayushman Card for cashless treatment at empanelled hospitals."
+      ]
+    },
+    "officialSource": "https://dashboard.nha.gov.in/",
+    "isActive": true
+  },
+  {
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "slug": "pradhan-mantri-matru-vandana-yojana",
+    "description": "A centrally sponsored maternity benefit programme under Mission Shakti by the Ministry of Women and Child Development providing partial wage compensation and promoting maternal and child health milestones.",
+    "category": "Healthcare",
+    "state": "All India",
+    "benefits": {
+      "description": "Direct Benefit Transfer cash incentive of Rs. 5,000 in two installments (Rs. 3,000 and Rs. 2,000) for the first living child, and Rs. 6,000 in a single installment for a second child if the second child is a girl.",
+      "amount": "Rs. 5,000 for first child; Rs. 6,000 for second girl child"
+    },
+    "eligibility": {
+      "minAge": 19,
+      "maxAge": null,
+      "gender": "Female",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [],
+      "incomeLimit": 800000,
+      "additionalCriteria": [
+        "Applicant must be a pregnant woman or lactating mother aged at least 19 years.",
+        "Must belong to eligible socio-economic categories including net family income below Rs. 8,00,000 per annum, SC/ST, BPL/NFSA ration card holder, PM-JAY beneficiary, e-Shram card holder, or MGNREGA job card holder.",
+        "Women in regular Central/State Government or PSU employment receiving paid maternity leave are excluded."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "Mother and Child Protection (MCP) Card",
+      "Eligibility Proof (Income Certificate, NFSA/BPL Card, Caste Certificate, or PM-JAY/e-Shram Card)",
+      "Aadhaar-seeded Bank or Post Office Account Details",
+      "Child Birth Registration and Immunization Record"
+    ],
+    "application": {
+      "mode": "Both",
+      "url": "https://pmmvy.wcd.gov.in/",
+      "instructions": [
+        "Register online through the Citizen Login on the PMMVY portal or approach the nearest Anganwadi Centre / ASHA worker.",
+        "Submit pregnancy registration, antenatal check-up, and eligibility category documents within 270 days of childbirth.",
+        "Update child birth registration and 14-week immunization records for subsequent installment disbursement."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/pmmvy",
+    "isActive": true
+  },
+  {
+    "name": "Prime Minister's Employment Generation Programme",
+    "slug": "prime-ministers-employment-generation-programme",
+    "description": "A central credit-linked subsidy programme administered by the Ministry of Micro, Small and Medium Enterprises (MSME) to generate self-employment opportunities through the establishment of new micro-enterprises in non-farm sectors.",
+    "category": "Employment",
+    "state": "All India",
+    "benefits": {
+      "description": "Margin money subsidy on bank loans for setting up new manufacturing or service micro-enterprises (up to 35% in rural areas and 25% in urban areas for special categories, and 25% rural / 15% urban for general category).",
+      "amount": "15% to 35% margin money subsidy on approved project cost"
+    },
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": null,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Entrepreneur",
+        "Self-Employed"
+      ],
+      "incomeLimit": null,
+      "additionalCriteria": [
+        "Applicant must be at least 18 years of age.",
+        "No income ceiling for setting up projects.",
+        "Minimum Class 8 pass educational qualification is required for projects costing above Rs. 10 lakh in manufacturing and above Rs. 5 lakh in business/service sectors.",
+        "Assistance is valid only for new micro-enterprise projects."
+      ]
+    },
+    "requiredDocuments": [
+      "Aadhaar Card",
+      "PAN Card",
+      "Project Report Summary",
+      "Educational Qualification Certificate (if applicable)",
+      "Caste or Special Category Certificate (if applicable)",
+      "Rural Area Certificate (if applicable)",
+      "Passport-size Photograph"
+    ],
+    "application": {
+      "mode": "Online",
+      "url": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+      "instructions": [
+        "Visit the KVIC PMEGP e-Portal and select Application for New Unit.",
+        "Fill out personal, project cost, and bank details and save applicant data.",
+        "Upload required documents and submit for agency and bank loan sanction."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/pmegp",
+    "isActive": true
+  },
+  {
+    "name": "Mukhyamantri Seekho Kamao Yojana",
+    "slug": "mukhyamantri-seekho-kamao-yojana",
+    "description": "A Madhya Pradesh state skill development and employability scheme implemented by the Department of Technical Education, Skill Development and Employment to provide paid On-the-Job Training (OJT) to educated youth in registered establishments.",
+    "category": "Employment",
+    "state": "Madhya Pradesh",
+    "benefits": {
+      "description": "Monthly training stipend based on educational qualification (75% paid by the State Government via DBT and 25% by the training establishment) along with a state certification upon completion.",
+      "amount": "Rs. 8,000 to Rs. 10,000 per month"
+    },
+    "eligibility": {
+      "minAge": 18,
+      "maxAge": 29,
+      "gender": "All",
+      "categories": [
+        "General",
+        "SC",
+        "ST",
+        "OBC",
+        "EWS"
+      ],
+      "occupations": [
+        "Unemployed Youth",
+        "Trainee"
+      ],
+      "incomeLimit": null,
+      "additionalCriteria": [
+        "Applicant must be a local resident of Madhya Pradesh aged between 18 and 29 years.",
+        "Must have passed at least Class 12, ITI, Diploma, or Undergraduate/Postgraduate degree.",
+        "Must possess a Samagra ID with completed Aadhaar e-KYC and an Aadhaar-seeded bank account."
+      ]
+    },
+    "requiredDocuments": [
+      "Samagra ID",
+      "Aadhaar Card",
+      "Domicile Certificate of Madhya Pradesh",
+      "Educational Qualification Marksheets (Class 12/ITI/Diploma/Degree)",
+      "Aadhaar-linked Bank Passbook",
+      "Passport-size Photograph"
+    ],
+    "application": {
+      "mode": "Online",
+      "url": "https://mmsky.mp.gov.in/",
+      "instructions": [
+        "Visit the Mukhyamantri Seekho Kamao Yojana portal and click Candidate Registration.",
+        "Verify Samagra ID via OTP, complete profile details, and upload qualification certificates.",
+        "Apply for listed vacancies in registered establishments and accept the online training contract upon selection."
+      ]
+    },
+    "officialSource": "https://www.myscheme.gov.in/schemes/mmsky",
+    "isActive": true
+  }
+]

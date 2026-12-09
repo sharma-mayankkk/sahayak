@@ -7,11 +7,9 @@ function MainLayout() {
     <div className="flex min-h-screen flex-col">
       <Navbar />
 
-      <main className="flex-1">
-        <div className="animate-fade-in-up">
-          <Outlet />
-        </div>
-      </main>
+      <div className="flex-1 animate-fade-in-up">
+        <Outlet />
+      </div>
 
       <Footer />
     </div>

@@ -1,6 +1,5 @@
-import { createContext, useContext, useState } from "react";
-
-const UserContext = createContext(null);
+import { useState } from "react";
+import { UserContext } from "./userContextState";
 
 function UserProvider({ children }) {
   const [user, setUser] = useState(() => {
@@ -25,8 +24,4 @@ function UserProvider({ children }) {
   );
 }
 
-function useUser() {
-  return useContext(UserContext);
-}
-
-export { UserProvider, useUser };
+export { UserProvider };

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" role="img" aria-labelledby="title description">
+  <title id="title">Community storybook illustration</title>
+  <desc id="description">A hand-painted 1990s-style Indian community scene with a farmer, student, elder, woman, home and fields.</desc>
+  <defs>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2"/>
+    </filter>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="turbulence" baseFrequency=".55" numOctaves="2" seed="13" result="grain"/>
+      <feColorMatrix in="grain" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .055 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <linearGradient id="washGreen" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#9CA17A"/>
+      <stop offset=".55" stop-color="#697B57"/>
+      <stop offset="1" stop-color="#4C6548"/>
+    </linearGradient>
+    <linearGradient id="washGold" x1=".1" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#E8C66C"/>
+      <stop offset="1" stop-color="#C68B43"/>
+    </linearGradient>
+    <linearGradient id="washBlue" x1="0" y1="0" x2="1" y2=".9">
+      <stop offset="0" stop-color="#AFC1C4"/>
+      <stop offset="1" stop-color="#6E909C"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#paper)">
+    <rect width="700" height="560" rx="18" fill="#EFE9D8"/>
+    <path d="M30 420 C115 382 191 420 268 397 C354 372 430 402 510 371 C575 346 633 356 674 330 L674 560 L30 560Z" fill="#AEB17A" opacity=".48"/>
+    <path d="M34 447 C144 418 214 463 316 426 C422 388 529 428 670 382 L670 560 L34 560Z" fill="#D6B75C" opacity=".34"/>
+
+    <!-- sun and clouds -->
+    <circle cx="568" cy="102" r="54" fill="#DDBA57" opacity=".74" filter="url(#rough)"/>
+    <path d="M56 117 C80 94 122 95 140 119 C165 111 185 128 182 148 C147 153 102 151 65 149 C43 143 43 128 56 117Z" fill="#F7F1DF" opacity=".78" filter="url(#rough)"/>
+    <path d="M213 72 C230 58 262 61 277 79 C293 70 314 82 309 101 C281 105 244 102 216 99 C205 93 203 80 213 72Z" fill="#F7F1DF" opacity=".62"/>
+
+    <!-- distant village and trees -->
+    <path d="M58 302 L58 238 L124 202 L190 238 L190 302Z" fill="url(#washGold)" filter="url(#rough)" stroke="#4A493E" stroke-width="3"/>
+    <path d="M42 242 L124 192 L205 243" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M103 302 L103 256 L145 256 L145 302Z" fill="#786D55" stroke="#4A493E" stroke-width="3"/>
+    <path d="M67 258 C43 250 45 222 68 215 C87 210 101 224 100 242" fill="#AFC1C4" stroke="#4A493E" stroke-width="3" filter="url(#rough)"/>
+
+    <path d="M184 305 C162 263 166 219 195 194 C224 220 228 265 207 305Z" fill="url(#washGreen)" stroke="#4A493E" stroke-width="3" filter="url(#rough)"/>
+    <path d="M197 300 C197 244 197 213 197 173" fill="none" stroke="#4A493E" stroke-width="3"/>
+
+    <!-- well -->
+    <ellipse cx="365" cy="335" rx="48" ry="23" fill="#B6A992" stroke="#4A493E" stroke-width="3" filter="url(#rough)"/>
+    <ellipse cx="365" cy="326" rx="36" ry="13" fill="#7896A3" stroke="#4A493E" stroke-width="3"/>
+    <path d="M320 330 L320 368 M410 330 L410 368" stroke="#4A493E" stroke-width="4"/>
+    <path d="M315 327 C337 299 393 299 416 327" fill="none" stroke="#4A493E" stroke-width="5"/>
+    <path d="M365 304 L365 327" stroke="#4A493E" stroke-width="3"/>
+
+    <!-- woman carrying vessel -->
+    <g filter="url(#rough)">
+      <circle cx="286" cy="245" r="35" fill="#B96F52" opacity=".72" stroke="#4A493E" stroke-width="3"/>
+      <path d="M251 245 C250 212 271 194 301 199 C329 204 337 230 322 252 C310 273 270 280 251 245Z" fill="#7896A3" opacity=".82" stroke="#4A493E" stroke-width="3"/>
+      <path d="M261 198 C275 178 303 178 319 196" fill="#3F5140" opacity=".74" stroke="#4A493E" stroke-width="3"/>
+      <path d="M270 281 C258 314 255 357 265 407 L316 407 C319 358 311 312 302 278Z" fill="#C77B58" opacity=".68" stroke="#4A493E" stroke-width="3"/>
+      <path d="M265 407 C260 428 250 447 235 461 M316 407 C321 430 331 447 348 460" fill="none" stroke="#4A493E" stroke-width="5" stroke-linecap="round"/>
+      <path d="M262 306 C240 324 225 350 212 375" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="207" cy="378" rx="15" ry="24" fill="#C49A52" stroke="#4A493E" stroke-width="3" transform="rotate(-18 207 378)"/>
+      <path d="M309 304 C332 329 348 355 357 381" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M278 266 C286 273 296 273 305 266" fill="none" stroke="#4A493E" stroke-width="2"/>
+      <circle cx="279" cy="245" r="2.5" fill="#4A493E"/>
+      <circle cx="303" cy="245" r="2.5" fill="#4A493E"/>
+    </g>
+
+    <!-- student -->
+    <g filter="url(#rough)">
+      <circle cx="463" cy="236" r="33" fill="#C9A65A" opacity=".72" stroke="#4A493E" stroke-width="3"/>
+      <path d="M430 237 C432 203 455 189 480 196 C505 204 512 229 499 251 C484 274 445 269 430 237Z" fill="#AEBE78" opacity=".78" stroke="#4A493E" stroke-width="3"/>
+      <path d="M438 203 C454 187 483 187 499 204" fill="#5E6147" opacity=".65" stroke="#4A493E" stroke-width="3"/>
+      <path d="M443 272 C435 316 437 358 447 404 L496 404 C500 354 493 312 487 269Z" fill="#E2C66D" opacity=".72" stroke="#4A493E" stroke-width="3"/>
+      <path d="M447 404 C441 424 435 444 424 462 M496 404 C501 425 511 444 525 462" fill="none" stroke="#4A493E" stroke-width="5" stroke-linecap="round"/>
+      <path d="M440 300 C420 321 408 344 400 370" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M491 298 C510 316 524 340 535 365" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M488 348 L540 333 L552 395 L500 408Z" fill="#F7F1DF" stroke="#4A493E" stroke-width="3"/>
+      <path d="M503 363 L525 355 M508 376 L532 368" stroke="#7C875C" stroke-width="3"/>
+    </g>
+
+    <!-- elder -->
+    <g filter="url(#rough)">
+      <circle cx="591" cy="273" r="32" fill="#B96F52" opacity=".68" stroke="#4A493E" stroke-width="3"/>
+      <path d="M558 273 C562 238 581 226 604 231 C628 236 636 259 624 279 C610 299 571 301 558 273Z" fill="#F2E2C3" opacity=".82" stroke="#4A493E" stroke-width="3"/>
+      <path d="M559 254 C570 226 607 223 624 248" fill="#7C875C" opacity=".8" stroke="#4A493E" stroke-width="3"/>
+      <path d="M566 306 C551 342 552 382 563 424 L617 424 C620 379 613 338 607 303Z" fill="#7896A3" opacity=".78" stroke="#4A493E" stroke-width="3"/>
+      <path d="M563 424 C554 440 547 456 538 470 M617 424 C627 442 637 455 651 470" fill="none" stroke="#4A493E" stroke-width="5" stroke-linecap="round"/>
+      <path d="M562 329 C541 347 528 365 517 386" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M610 327 C633 347 645 365 655 389" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M568 266 C581 278 601 280 615 268" fill="none" stroke="#4A493E" stroke-width="2"/>
+    </g>
+
+    <!-- farmer in foreground -->
+    <g filter="url(#rough)">
+      <circle cx="174" cy="402" r="30" fill="#A7684F" opacity=".75" stroke="#4A493E" stroke-width="3"/>
+      <path d="M142 402 C146 367 174 354 198 368 C217 380 217 403 203 420 C187 437 150 430 142 402Z" fill="#D7C16F" opacity=".78" stroke="#4A493E" stroke-width="3"/>
+      <path d="M145 383 C164 362 197 362 216 384 L205 391 C186 377 168 376 149 392Z" fill="#D5A64B" stroke="#4A493E" stroke-width="3"/>
+      <path d="M147 430 C132 467 132 500 142 525 L190 525 C194 492 190 457 188 426Z" fill="#405C43" opacity=".82" stroke="#4A493E" stroke-width="3"/>
+      <path d="M142 525 C135 536 127 543 118 548 M190 525 C196 536 205 543 214 548" fill="none" stroke="#4A493E" stroke-width="5" stroke-linecap="round"/>
+      <path d="M143 451 C120 460 105 473 93 493" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M188 449 C210 461 224 476 234 497" fill="none" stroke="#4A493E" stroke-width="4" stroke-linecap="round"/>
+      <path d="M93 493 L86 535" stroke="#4A493E" stroke-width="5"/>
+    </g>
+
+    <!-- fields and pencil-like marks -->
+    <path d="M213 521 C283 488 329 518 393 492 C454 466 511 498 610 452" fill="none" stroke="#4A493E" stroke-width="3" opacity=".65"/>
+    <path d="M260 507 C270 484 281 462 293 442 M278 498 C264 488 255 476 250 462 M294 489 C310 480 322 468 328 452" fill="none" stroke="#4A493E" stroke-width="3" opacity=".7"/>
+    <path d="M54 503 C78 482 104 480 129 498 M620 497 C637 480 655 478 677 491" fill="none" stroke="#4A493E" stroke-width="3" opacity=".55"/>
+
+    <!-- loose ink strokes and handwritten label -->
+    <path d="M96 106 C146 82 210 84 250 113" fill="none" stroke="#4A493E" stroke-width="2" opacity=".32"/>
+    <path d="M452 118 C486 102 531 104 557 124" fill="none" stroke="#4A493E" stroke-width="2" opacity=".28"/>
+  </g>
+</svg>

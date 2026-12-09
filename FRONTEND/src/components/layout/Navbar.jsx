@@ -9,10 +9,10 @@ function Navbar() {
   const closeMenu = () => setMenuOpen(false);
 
   const navLinkClass = ({ isActive }) =>
-    `text-[14px] font-medium transition-colors duration-200 ${
+    `nav-link ${
       isActive
-        ? "text-primary"
-        : "text-text-secondary hover:text-primary"
+        ? "nav-link-active"
+        : ""
     }`;
 
   const scrollToSection = (sectionId) => {
@@ -29,7 +29,7 @@ function Navbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white/95 backdrop-blur-md">
+    <header className="storybook-header sticky top-0 z-50">
 
       <div className="page-container flex h-[78px] items-center justify-between">
 
@@ -39,8 +39,8 @@ function Navbar() {
           onClick={closeMenu}
           className="flex items-center"
         >
-          <span className="text-[28px] font-bold tracking-[-1.8px] text-primary">
-            sahayak<span className="text-terracotta">.</span>
+          <span className="brand-mark">
+            sahayak<span>.</span>
           </span>
         </Link>
 

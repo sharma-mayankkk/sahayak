@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap');
 
 @import "tailwindcss";
@@ -8,27 +7,31 @@
 ======================================== */
 
 @theme {
-  --color-primary: #245B8F;
-  --color-primary-dark: #19446D;
-  --color-primary-light: #EAF1F8;
+  --color-primary: #405C43;
+  --color-primary-dark: #304835;
+  --color-primary-light: #E7E9DC;
 
-  --color-background: #F5F7FA;
+  --color-background: #FFFFFF;
   --color-surface: #FFFFFF;
-  --color-surface-muted: #EDF1F5;
+  --color-surface-muted: #F7F7F4;
 
-  --color-sage: #EAF1F8;
-  --color-terracotta: #E49A55;
+  --color-sage: #7C875C;
+  --color-mustard: #D5A64B;
+  --color-terracotta: #B96F52;
+  --color-dusty-blue: #7896A3;
 
-  --color-text-primary: #202B38;
-  --color-text-secondary: #687586;
-  --color-text-muted: #98A2AF;
+  --color-text-primary: #393831;
+  --color-text-secondary: #777267;
+  --color-text-muted: #777267;
+  --color-charcoal: #393831;
 
-  --color-border: #E2E8F0;
-  --color-border-strong: #CBD5E1;
+  --color-border: #DED8CA;
+  --color-border-strong: #C9C1AF;
 
   --font-heading: "Newsreader", Georgia, serif;
   --font-body: "DM Sans", sans-serif;
 }
+
 /* ========================================
    GLOBAL RESET
 ======================================== */
@@ -45,8 +48,9 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: #F5F7FA;
-  color: #202B38;
+  background:
+    #FFFFFF;
+  color: #393831;
   font-family: "DM Sans", sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -82,6 +86,7 @@ img {
   background: #DCE9F5;
   color: #19446D;
 }
+
 /* ========================================
    TYPOGRAPHY
 ======================================== */
@@ -343,6 +348,7 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
@@ -389,4 +395,364 @@ p {
   .btn-outline {
     padding-inline: 17px;
   }
+}
+
+/* ========================================
+   STORYBOOK EDITORIAL FOUNDATION
+======================================== */
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  content: "";
+  pointer-events: none;
+  opacity: 0.08;
+  background-image:
+    repeating-linear-gradient(7deg, rgb(57 56 49 / 3%) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(93deg, rgb(57 56 49 / 2%) 0 1px, transparent 1px 9px);
+  mix-blend-mode: multiply;
+}
+
+.storybook-header {
+  background: rgb(255 255 255 / 96%);
+  border-bottom: 1px solid rgb(201 193 175 / 75%);
+  backdrop-filter: blur(10px);
+}
+
+.brand-mark {
+  color: #405C43;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 29px;
+  font-weight: 650;
+  letter-spacing: -1.5px;
+  line-height: 1;
+}
+
+.brand-mark span {
+  color: #B96F52;
+  font-size: 34px;
+}
+
+.nav-link {
+  position: relative;
+  color: #777267;
+  font-size: 14px;
+  font-weight: 650;
+  transition: color 180ms ease;
+}
+
+.nav-link::after {
+  position: absolute;
+  right: 0;
+  bottom: -10px;
+  left: 0;
+  height: 2px;
+  content: "";
+  background: #D5A64B;
+  transform: scaleX(0) rotate(-1deg);
+  transition: transform 180ms ease;
+}
+
+.nav-link:hover,
+.nav-link-active {
+  color: #405C43;
+}
+
+.nav-link-active::after {
+  transform: scaleX(1) rotate(-1deg);
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline {
+  border-radius: 10px 8px 11px 7px;
+  letter-spacing: 0.01em;
+  box-shadow: 0 3px 0 rgb(57 56 49 / 8%);
+}
+
+.btn-primary {
+  background: #405C43;
+  border-color: #405C43;
+  color: #FFFDF7;
+}
+
+.btn-primary:hover {
+  background: #304835;
+  border-color: #304835;
+  box-shadow: 0 5px 12px rgb(57 56 49 / 12%);
+}
+
+.btn-secondary {
+  background: #FFFDF7;
+  color: #405C43;
+  border-color: #C9C1AF;
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid #DED8CA;
+  border-radius: 16px 13px 17px 12px;
+  box-shadow:
+    0 8px 22px rgb(57 56 49 / 5%),
+    inset 0 0 0 1px rgb(255 255 255 / 55%);
+}
+
+.card-interactive:hover {
+  border-color: #C9C1AF;
+  box-shadow:
+    5px 9px 0 rgb(213 166 75 / 13%),
+    0 14px 30px rgb(57 56 49 / 8%);
+}
+
+.form-input {
+  background: #FFFDF7;
+  border: 1px solid #C9C1AF;
+  border-radius: 8px 10px 7px 9px;
+}
+
+.form-input:focus {
+  border-color: #405C43;
+  box-shadow: 0 0 0 3px rgb(64 92 67 / 10%);
+}
+
+.badge {
+  border: 1px solid rgb(64 92 67 / 12%);
+  border-radius: 999px 900px 999px 880px;
+  background: #E7E9DC;
+  color: #405C43;
+}
+
+.storybook-footer {
+  background: #FFFFFF;
+  border-top: 1px solid #DED8CA;
+}
+
+.editorial-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #B96F52;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.editorial-kicker::before {
+  width: 34px;
+  height: 1px;
+  content: "";
+  background: #D5A64B;
+  transform: rotate(-2deg);
+}
+
+.sketch-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #C9C1AF;
+  border-radius: 48% 52% 49% 51% / 4% 5% 4% 5%;
+  background:
+    radial-gradient(circle at 72% 24%, rgb(213 166 75 / 22%), transparent 20%),
+    radial-gradient(circle at 27% 73%, rgb(120 150 163 / 18%), transparent 23%),
+    #EFEADF;
+  box-shadow:
+    7px 8px 0 rgb(185 111 82 / 8%),
+    inset 0 0 28px rgb(57 56 49 / 5%);
+}
+
+.hero-artwork {
+  position: relative;
+  overflow: visible;
+  width: min(100%, 520px);
+  max-height: 520px;
+  justify-self: end;
+  background: #FFFFFF;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.hero-artwork img {
+  display: block;
+  width: 520px;
+  max-width: 100%;
+  height: auto;
+  max-height: 520px;
+  margin-inline: auto;
+  border: 0;
+  border-radius: 0;
+  background: #FFFFFF;
+  box-shadow: none;
+  filter: none;
+}
+
+.painted-caption {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  z-index: 3;
+  padding: 7px 12px 8px;
+  border: 1px solid rgb(57 56 49 / 28%);
+  border-radius: 3px 5px 2px 4px;
+  background: rgb(255 253 247 / 91%);
+  color: #405C43;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 14px;
+  font-style: italic;
+  box-shadow: 2px 3px 0 rgb(57 56 49 / 7%);
+  transform: rotate(-1deg);
+}
+
+.category-painting {
+  overflow: hidden;
+  border: 1px solid #C9C1AF;
+  border-radius: 46% 54% 48% 52% / 50% 47% 53% 50%;
+  box-shadow: 3px 4px 0 rgb(213 166 75 / 14%);
+  transform: rotate(-1deg);
+}
+
+.sketch-frame::after {
+  position: absolute;
+  inset: 11px;
+  content: "";
+  pointer-events: none;
+  border: 1px dashed rgb(64 92 67 / 20%);
+  border-radius: 46% 54% 52% 48% / 5% 4% 6% 5%;
+}
+
+.hand-arrow {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 34px;
+  font-style: italic;
+  color: #B96F52;
+  transform: rotate(-8deg);
+}
+
+.illustration-line {
+  stroke: #393831;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.illustration-fill-green {
+  fill: #7C875C;
+  stroke: #393831;
+  stroke-width: 2;
+}
+
+.illustration-fill-mustard {
+  fill: #D5A64B;
+  stroke: #393831;
+  stroke-width: 2;
+}
+
+.illustration-fill-blue {
+  fill: #7896A3;
+  stroke: #393831;
+  stroke-width: 2;
+}
+
+.illustration-fill-terracotta {
+  fill: #B96F52;
+  stroke: #393831;
+  stroke-width: 2;
+}
+
+.page-shell {
+  min-height: 70vh;
+  background: #FFFFFF;
+}
+
+
+/* ========================================
+   SAHAYAK AI CHATBOT ANIMATIONS
+======================================== */
+
+.sahayak-chat-panel {
+  transform-origin: bottom right;
+  animation: sahayakChatOpen 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes sahayakChatOpen {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.94);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.sahayak-chat-launcher {
+  animation: sahayakButtonAppear 450ms ease-out both;
+}
+
+@keyframes sahayakButtonAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sahayak-chat-panel,
+  .sahayak-chat-launcher {
+    animation: none !important;
+  }
+}
+
+.sahayak-chat-greeting {
+  animation: sahayakGreeting 450ms ease-out both;
+}
+
+@keyframes sahayakGreeting {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CHATBOT INPUT FOCUS FIX */
+.sahayak-chat-input-wrap,
+.sahayak-chat-input-wrap:focus-within {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.sahayak-chat-input-field,
+.sahayak-chat-input-field:focus,
+.sahayak-chat-input-field:focus-visible,
+.sahayak-chat-input-field:active {
+  outline: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  appearance: none;
+}
+
+.storybook-footer h2 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.storybook-footer h2 span {
+  color: #E5BD83 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
 }
